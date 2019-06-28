@@ -9,5 +9,7 @@ Run: "pip install six" in terminal
 
 Run: "sudo scons build/X86/gem5.opt" in terminal (gem5 will start building will take ~1-2 hours)
 
+Potential error: something that looks like "threadid>=0" change this to "threadid>= (bool) 0"
+
 if you want to run gem5 make sure that compilation is done statically
 example -> g++ -o tests/test-progs/pim-hello/hellopim tests/test-progs/pim-hello/pim_test.cpp - static -I./include/ ./util/m5/m5op_x86.s
