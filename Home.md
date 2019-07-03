@@ -1,7 +1,7 @@
 Welcome to the acceleratedBDI wiki!
 
 setting up GEM5
-//After downloading gem5 from git hub ->
+//After downloading gem5 from git hub -> https://github.com/vineodd/PIMSim
 change directory to GEM5Simulation then change directory to gem5.
 in gem5 directory run: " sudo apt install scons protobuf-compiler python-dev zlib1g-dev libprotobuf-dev libgoogle-perftools-dev m4 g++ "
 
